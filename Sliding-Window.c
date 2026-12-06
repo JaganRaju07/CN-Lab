@@ -36,3 +36,17 @@ Theory – Viva key points
 - Selective Repeat retransmits only lost/erroneous frames.
 - Sliding Window is also used in TCP flow control.
 */
+
+/*
+Sliding Window
+What is flow control? Stopping a fast sender from overwhelming a slow receiver.
+What is a sliding window? The set of frames the sender may send without waiting for ACKs. It moves forward as ACKs arrive.
+What do the random values 0, 1, 2 mean in your code? ACK, timeout and error.
+What happens on a timeout or error? The window does not move.
+Why does the window shrink at the end? No new packets are left, so only the front moves.
+Stop-and-wait vs sliding window? Stop-and-wait uses window size 1. Sliding window keeps the link busy.
+Go-Back-N vs Selective Repeat? GBN resends the lost frame and all after it. SR resends only the lost frame.
+Window size with n-bit sequence numbers? GBN ≤ 2ⁿ − 1, SR ≤ 2ⁿ⁻¹.
+Does your program implement GBN or SR? No. It only simulates events and window movement, and it does not retransmit.
+Why is your output different from the record? The events are random.
+*/
