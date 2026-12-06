@@ -35,3 +35,16 @@ int main(){
 
     return 0;
 }
+
+/* 
+CRC
+What is CRC? An error-detecting code based on polynomial (modulo-2) division.
+Why XOR? Modulo-2 arithmetic has no carries.
+How many zeros are appended? Divisor length − 1. Here 5 − 1 = 4.
+What is the remainder for your input? 1110.
+What does the sender transmit? Data + remainder: 1101011011 + 1110.
+How does the receiver check? It divides the received bits by the same divisor. A zero remainder means no error.
+What is 10011 as a polynomial? x⁴ + x + 1.
+Can CRC correct errors? No, it only detects them.
+Where is it used? The data link layer (Ethernet CRC-32).
+*/
